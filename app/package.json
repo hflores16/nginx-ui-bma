@@ -32,7 +32,7 @@
     "@xterm/xterm": "^6.0.0",
     "antdv-next": "~1.5.4",
     "apexcharts": "^7.4.0",
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "dayjs": "^1.11.23",
     "echarts": "^6.1.0",
     "highlight.js": "^11.12.0",
